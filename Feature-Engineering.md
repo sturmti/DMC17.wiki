@@ -1,4 +1,4 @@
-# Based on: price and competitorPrice
+## Based on: price and competitorPrice
 * **diffPriceCompetitorPrice:** Difference between price and competitorPrice (= price - competitorPrice)
 * **ratioDiffPriceCompetitorPriceToPrice:** Ratio of diffPriceCompetitorPrice to price (= diffPriceCompetitorPrice/price)
 * **ratioDiffPriceCompetitorPriceToCompetitorPrice:** Ratio of diffPriceCompetitorPrice to competitorPrice (= diffPriceCompetitorPrice/competitorPrice)
