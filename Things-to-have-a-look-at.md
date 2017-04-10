@@ -1,2 +1,0 @@
-## train.csv
-* Because of the flexible pricing, have a look at the mean and max difference for single products or product types. Are there any stable product types? Are there products that differ a lot over time?
