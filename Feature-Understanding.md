@@ -1,7 +1,7 @@
 ## Unit
-Unique values:
+Unique values (with possible meaning):
 * **ST:** Stück
-* **P:** 
+* **P:** Paket (?!)
 * **G:** Gramm
 * **KG:** Kilogramm
 * **ML:** Milliliter
