@@ -17,7 +17,7 @@ EVALUATION
 2. Predict revenue
 
 You can try to predict either directly the revenue or the number of ordered instances
-Should have a look at the meaning of the product groups -> Might be a hierarchy 
+Should have a look at the meaning of the product groups -> Might be a hierarchy, check if you can google and find a catalog or something to find out what they actually mean
 
 Have a look at the distribution!
 Get a feeling for quantity of missing values
