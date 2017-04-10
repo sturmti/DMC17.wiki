@@ -1,10 +1,10 @@
 ## Unit
 Unique values:
 * **ST:** Stück
-* **G:**
-* **ML:**
-* **P:**
+* **G:** Gramm
+* **ML:** Milliliter
+* **P:** 
 * **KG:** Kilogramm
-* **M:**
-* **L:**
-* **CM:**
+* **M:** Meter
+* **L:** Liter
+* **CM:** Centimeter
