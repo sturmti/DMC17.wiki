@@ -1,5 +1,5 @@
 ## Based on: click, basket, order
-* actionType: indicates if the action was a click, basket or order in one single feature ("click", "basket", "order")
+* **actionType:** indicates if the action was a click, basket or order in one single feature ("click", "basket", "order")
 
 ## Based on: price and competitorPrice
 * **diffPriceCompetitorPrice:** Difference between price and competitorPrice  
