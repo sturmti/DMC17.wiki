@@ -7,7 +7,15 @@ Unique values (with possible meaning):
 * **ML:** Milliliter
 * **L:** Liter
 * **CM:** Centimeter
-* **M:** Meter
+* **M:** Meter  
+| unit | ST | P | G | KG | ML | L | CM | M |
+| ---- | -- | - | - | -- | -- | - | -- | - | 
+
+|     unit     |     ST    |   P   |   G   |   KG   |   ML  |  L    | CM    | M | 
+| ------------ | --------- | ----- | ----- | ------ | ----- |
+| Distribution | 0.4565918 | 0.006 | 0.176 | 0.0001 | 0.359 |
+
+
 
 **Might make sense:**
 Transform (with the dependent features) KG to G, L to ML, M to CM and P to ST to reduce the number of unique values.
