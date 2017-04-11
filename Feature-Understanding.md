@@ -20,3 +20,39 @@ Höchstwahrscheinlich handelt es sich um ein Flag, das angibt, ob das Produkt ei
 * Alle Generic-Products haben (ohne Ausnahme) einen Sales-Index von 40
 * Der Salex-Index hat wohl etwas mit der Dosierungsempfehlung zu tun und hat nur vier mögliche Werte, mit stark ungleicher Verteilung: 40 (~35%), 44 (~0,006%) , 52 (~4,5%), 53 (~60%)
 * Generika sind im Durchschnitt preiswerter als andere Produkte; wird also vermutlich ein relevanter Wert bei der Revenue-Prediction sein
+
+## Group ID
+The field group ID in the items.csv table contains a string with numbers and letters.  
+### Observations
+
+* **"2G" vs "18OI0EOI"**: 2 digits min, 8 digits max
+* **at the 3rd position often an O**: 95% of all entries  
+--> Thus evaluation per digit and looking at the combination of different values for the positions
+* **1digit:** values "1", "2"  
+--> no empty values
+* **2digit:** 15 different values  
+--> no empty values
+* **3digit:** 3 diff values  
+--> 305 empty values (entries with only 2 digits)
+* **4digit:** 10 diff values  
+--> 305 empty values  
+
+**=> Conclusion:** It might be good to look at the GroupID in groups
+
+* **1+2digit:** 21 diff values  
+--> 9 combinations of digit 1 and 2 do not exist
+* **3+4digit:** 16 diff values  
+--> 14 combinations of digit 3 and 4 do not exist
+
+### Analysis for digits 5 to 8
+* **digit5:** 15 diff values  
+--> 4.394 empty
+* **digit6:** 13 diff values  
+--> 16376 --> digits 6 and higher do not exist for 74% of the entries
+* **digit7:** 6 diff values
+* **digit8:** 10 diff values
+
+### Combining digits:
+* **7+8:** 34 diff values out of 60 (only 2 have more than 500 entries, 12 more than 100 entries)
+* **5+6:** 53 diff values (expected possible would be 195)
+* **1+2+3+4:** 87 diff values (from 336 possible = 21*16)
