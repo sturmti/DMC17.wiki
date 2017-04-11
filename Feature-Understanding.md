@@ -9,13 +9,6 @@ Unique values (with possible meaning):
 * **CM:** Centimeter
 * **M:** Meter  
 
-|     unit     |     ST    |   P   |   G   |   KG   |   ML  |  L    |   CM    |   M   | 
-| ------------ | --------- | ----- | ----- | ------ | ----- | ----- | ------- | ----- |
-| absolute Dis |   10061   |  134  | 3878  |    6   | 7914  |  28   |    1    |  13   |
-| relative Dis | 0.4565918 | 0.006 | 0.176 | 0.0001 | 0.359 | 0.001 | 0.00001 | 0.001 |
-
-
-
 **Might make sense:**
 Transform (with the dependent features) KG to G, L to ML, M to CM and P to ST to reduce the number of unique values.
 
