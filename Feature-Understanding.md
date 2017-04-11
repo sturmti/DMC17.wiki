@@ -14,10 +14,11 @@ Unique values (with possible meaning):
 | absolute Dis |   10061   |  134  | 3878  |    6   | 7914  |  28   |    1    |  13   |
 | relative Dis | 0.4565918 | 0.006 | 0.176 | 0.0001 | 0.359 | 0.001 | 0.00001 | 0.001 |
 
-**Might make sense:**
-Transform (with the dependent features) KG to G, L to ML, M to CM and P to ST to reduce the number of unique values.
+**Problem:** Distribution is very unbalanced: "ST", "ML" and "G" together have a distribution of 0.992. 
 
-**BUT:** It seems to be impossible to transform P to ST because we don't know how many pieces are in one box!
+* **Might make sense:** Transform (with the dependent features) KG to G, L to ML, M to CM and P to ST to reduce the number of unique values.
+
+* **BUT:** It seems to be impossible to transform P to ST because we don't know how many pieces are in one box!
 
 ## Generic Product
 Höchstwahrscheinlich handelt es sich um ein Flag, das angibt, ob das Produkt ein Generikum ist. Generika sind "Nachahmer-Produkte", die von Firmen verkauft werden, die das entsprechende Präparat nicht erforscht haben, sobald der entsprechende Patentschutz abgelaufen ist. (Z.B. Acetylsalicylsäure (Aspirin) ist heutzutage auch in vielen anderen Medikamenten enthalten)
