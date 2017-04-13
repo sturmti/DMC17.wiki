@@ -1,3 +1,27 @@
+## Availability
+Possible meaning of possible values:
+* 1 - is a sign for available in storage
+* 2 - can be delivered in the next days
+* 3 - needs a few more days to be delivered 
+* 4 - is in general not available at the moment
+
+Very unbalanced distribution:
+* 1: occurs 2.515.572 times (91,3% of overall) --> leads 55,6% to click, 17,6% to basket, 26,8% to order
+* 2:   185.194 --> 75% click, 10,4% basket, 14,6% order
+* 3:    44.893 --> 78% click, 12% basket, 10% order
+* 4:    10.344 --> 99,8% click
+
+**Interesting** is that the day of the transaction seems to have a general impact on availability status:
+It is more likely that a product is not available on later days...
+Average of day:
+* 1: 49.8, 
+* 2: 50.6, 
+* 3: 51.1, 
+* 4: 59.16
+
+Furthermore you can observe that there is an advertisement in ~ 35% of the available products, but less than 10% for each of the other availability status.
+
+
 ## Unit
 Unique values (with possible meaning):
 * **ST:** Stück
