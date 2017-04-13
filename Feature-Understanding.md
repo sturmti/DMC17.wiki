@@ -54,6 +54,10 @@ Höchstwahrscheinlich handelt es sich um ein Flag, das angibt, ob das Produkt ei
 
 ## Group ID
 The field group ID in the items.csv table contains a string with numbers and letters.  
+Ideas for the meaning of the group could be a product group in terms of main protein (or main ingredient, i.e. searchin in google for "2FOI" (the most frequent group) brings you 
+or the combination of different acronyms stands for some other general information about the product group. 
+However, these digits do not seem to be independent, since all possible combinations would be 1Mio possibilities and we 'only' observe 522 different groups. 
+
 ### Observations
 
 * **"2G" vs "18OI0EOI"**: 2 digits min, 8 digits max
