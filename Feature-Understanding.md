@@ -69,7 +69,16 @@ As you can see in the first table, this basically results from the unbalanced pr
 * **ML:** *314* unique values; contains *integers*, *floats* and *nominals* (like "3X10" or "40X0.5") 
 * **L:** *1*; *1X0.5*; *1X2*; *10*; *1.5*; *2*; *5*
 * **CM:** *100X220*
-* **M:** *30*; *50*; *40*; *1X5*; *35*; *20*
+* **M:** *30*; *50*; *40*; *1X5*; *35*; *20*  
+
+**--> Meaning of the nominals:**
+* **First number:** represents the number of packets or pieces (= Integer) 
+* **Second number:** represents the quantity (depending on the unit this can be integer or float)
+
+### Conclusion:
+We can create 2 features out of this by splitting up the nominals (e.g. "40X0.5"): 
+* 
+* 
 
 
 ## Generic Product
