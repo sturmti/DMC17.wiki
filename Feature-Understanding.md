@@ -79,6 +79,7 @@ As you can see in the first table, this basically results from the unbalanced pr
 We can create 2 features out of this by splitting up the nominals (e.g. "40X0.5"): 
 * **numberOfPackets:** Represents the first number of the nominals -> number of Packets of each product
 * **quantityByPacket:** Represents the second number of the nominals -> quantity w.r.t. the unit by each packet  
+
 **NOTE:** For records that only have a single number as values for the content feature, we assume numberOfPackets = 1.
 
 ## Generic Product
