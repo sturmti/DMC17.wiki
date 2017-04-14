@@ -1,3 +1,5 @@
+**NOTE:** This page should be used to document the features that we created by ourselves. 
+
 ## Based on: revenue, price
 * **quantity:** quantity of ordered products, NA if action is click or basket  
 (= revenue / price)
