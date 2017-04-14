@@ -1,7 +1,7 @@
 **NOTE:** Please use this page to document your created csv files. Simply list the contained column names in the right order.
 
-## train.csv
-# train_V1.1.csv
+# train.csv
+## train_V1.1.csv
 1. lineID
 2. day
 3. pid
@@ -24,7 +24,7 @@
 20. hasRevenue
 
 
-# train_V1.0.csv
+## train_V1.0.csv
 1. lineID
 2. day
 3. pid
@@ -37,8 +37,8 @@
 10. price
 11. revenue
 
-## items.csv
-# items_V1.0.csv
+# items.csv
+## items_V1.0.csv
 1. pid
 2. manufacturer
 3. group
@@ -51,5 +51,5 @@
 10. campaignIndex
 11. rrp
 
-## class.csv
-# class_V1.0.csv
+# class.csv
+## class_V1.0.csv
