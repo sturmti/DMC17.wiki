@@ -62,11 +62,11 @@ As you can see in the first table, this basically results from the unbalanced pr
 * Represent numbers but have to be seen as nominals (because there are not only values like "30" but also like "2X50")
 
 ### Values w.r.t. unit types:
-* **ST:** 202 unique values; contains integers but also nominal values (like "2X30")
-* **P:** 1, 2
-* **G:** 285 unique values; contains integers, floats and nominal values  (like "3X10"); contains 1 suspicious value: "L   125" (in 128 records)
-* **KG:**
-* **ML:**
+* **ST:** *202* unique values; contains integers but also nominal values (like "2X30")
+* **P:** *1, 2*
+* **G:** *285* unique values; contains integers, floats and nominal values  (like "3X10"); contains 1 suspicious value: "L   125" (in 128 records)
+* **KG:** *1.5, 1, 5*
+* **ML:** *314* unique values; 
 * **L:**
 * **CM:**
 * **M:**
