@@ -15,6 +15,6 @@ Prior to each classification run usually stands an idea of what could be tried a
 Results (so far):
 - The group attribute was important in the classification of revenue YES vs NO (same as oder TRUE vs FALSE).
 - Extracting information from single digits and combinations of them didn't improve classification of order (TRUE vs FALSE). --> Assumption 1 doesn't hold
---> Einzelne Werte wie "18O" und "2FOI" konnten als Proteine gefunden werden, aber flächendeckend konnte ich die Produktgruppen nicht eindeutig zuordnen (2hrs research on google)
+- Einzelne Werte wie "18O" und "2FOI" konnten als Proteine gefunden werden, aber flächendeckend konnte ich die Produktgruppen nicht eindeutig zuordnen (2hrs research on google)
 
 
