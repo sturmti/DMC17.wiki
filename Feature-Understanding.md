@@ -71,15 +71,15 @@ As you can see in the first table, this basically results from the unbalanced pr
 * **CM:** *100X220*
 * **M:** *30*; *50*; *40*; *1X5*; *35*; *20*  
 
-**--> Meaning of the nominals:**
+### Meaning of the nominals:
 * **First number:** represents the number of packets or pieces (= Integer) 
 * **Second number:** represents the quantity (depending on the unit this can be integer or float)
 
 ### Conclusion:
 We can create 2 features out of this by splitting up the nominals (e.g. "40X0.5"): 
-* 
-* 
-
+* numberOfPackets: Represents the first number of the nominals -> number of Packets of each product
+* quantityByPacket: Represents the second number of the nominals -> quantity w.r.t. the unit by each packet
+**NOTE:** For records that only have a single number as values for the content feature, we assume numberOfPackets = 1.
 
 ## Generic Product
 Höchstwahrscheinlich handelt es sich um ein Flag, das angibt, ob das Produkt ein Generikum ist. Generika sind "Nachahmer-Produkte", die von Firmen verkauft werden, die das entsprechende Präparat nicht erforscht haben, sobald der entsprechende Patentschutz abgelaufen ist. (Z.B. Acetylsalicylsäure (Aspirin) ist heutzutage auch in vielen anderen Medikamenten enthalten)
