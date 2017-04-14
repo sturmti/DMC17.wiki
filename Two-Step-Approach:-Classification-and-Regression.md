@@ -5,7 +5,7 @@
 3) With which probability does the transaction yield a revenue?
 
 For each question different features and different algorithms can be tried 
-- Classification results
+- Classification results [Collecting results](https://github.com/sturmti/DMC17/wiki/Collecting-Results)
 
 ## Second step: Predicting the amount of revenue (Regression)
 1) What is the forecasted revenue without prior classification?
