@@ -1,5 +1,6 @@
 **NOTE:** This page should be used to document the features that we've created.
 
+# Only based on train.csv
 ## Based on: revenue, price
 * **quantity:** quantity of ordered products, NA if action is click or basket  
 (= revenue / price)
@@ -23,3 +24,10 @@
 
 ## Based on: pid
 * **Frequently bought products:** Think about how to calculate frequently bought items. (Was the Products bought during the last three days?)
+
+# Only based on items.csv
+## Based on: unit
+* **unit_is_ST:** Bins the unit feature into 2 bins: 0 and 1 (with 1 indicating: unit == "ST")
+* **unit_ST_ML_OTHER:** Bins the unit feature into 3 bins: "ST", "ML" and "OTHER"
+
+# Based on trainItems.csv (join of train.csv and items.csv)
