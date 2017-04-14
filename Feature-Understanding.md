@@ -51,9 +51,9 @@ Unique values (with possible meaning):
 As you can see in the first table, this basically results from the unbalanced product offering. The relative distributions in the 2 files are very similar which can be explained: the probability to interact (click, basket or order) with a "ST" product is way higher than with a "CM" product.
 
 * **Solution #1:** Transform (with the dependent features) KG to G, L to ML, M to CM and P to ST to reduce the number of unique values. **BUT:** It seems to be impossible to transform P to ST because we don't know how many pieces are in one box!
-* **Solution #2:** balance the distribution by grouping like: 
-  * ST, notST
-  * ST, ML, other  
+* **Solution #2:** balance the distribution with binning: 
+  * 2 bins: ST and notST
+  * 3 bins: ST, ML and other  
 
 
 ## Generic Product
