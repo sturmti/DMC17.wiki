@@ -1,6 +1,7 @@
-Welcome to the DMC17 wiki!
+## Welcome to the DMC17 wiki!
 
 Recalling the DMI lecture, a data mining project has the following steps
+
 Selection --> Preprocessing --> Transformation --> Data Mining --> Interpretation / Evaluation
 
 ## Selection & Preprocessing & Transformation
