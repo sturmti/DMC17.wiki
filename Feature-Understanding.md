@@ -52,7 +52,7 @@ As you can see in the first table, this basically results from the unbalanced pr
 
 * **Solution #1:** Transform (with the dependent features) KG to G, L to ML, M to CM and P to ST to reduce the number of unique values. **BUT:** It seems to be impossible to transform P to ST because we don't know how many pieces are in one box!
 * **Solution #2:** balance the distribution with binning: 
-  * **2 bins:** ST and notST
+  * **2 bins:** *ST* (distr: 0.4834) and *notST* (distr: 0.5166)
   * **3 bins:** ST, ML and other  
 
 
