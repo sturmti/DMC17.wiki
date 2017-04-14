@@ -1,4 +1,11 @@
-**NOTE:** Please use this page to document your created csv files. Simply list the contained column names in the right order.
+**NOTE:** Please use this page to document your created csv files. Simply list the contained column names in the right order.  
+
+#### Files:
+* **train.csv**
+* **items.csv**
+* **trainItems.csv** [train.csv left join with items.csv]
+* **class.csv**
+
 
 # train.csv
 ## train_v1.1.csv
@@ -50,6 +57,30 @@
 9. category
 10. campaignIndex
 11. rrp
+
+# trainItems.csv
+## trainItems_v1.0.csv
+1. lineID
+2. day
+3. pid
+4. adFlag
+5. availability
+6. competitorPrice
+7. click
+8. basket
+9. order
+10. price
+11. revenue
+12. manufacturer
+13. group
+14. content
+15. unit
+16. pharmForm
+17. genericProduct
+18. salesIndex
+19. category
+20. campaignIndex
+21. rrp
 
 # class.csv
 ## class_v1.0.csv
