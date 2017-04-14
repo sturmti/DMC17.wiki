@@ -114,3 +114,10 @@
 
 # class.csv
 ## class_v1.0.csv
+* lineID
+* day
+* pid
+* adFlag
+* availability
+* competitorPrice
+* price
