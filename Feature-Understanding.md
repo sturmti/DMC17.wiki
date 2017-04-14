@@ -56,11 +56,20 @@ As you can see in the first table, this basically results from the unbalanced pr
   * **3 bins:** ST (0.4834), ML (0.3367) and other (0.1799)  
 
 ## Content
-### Values:
+### Values in general:
 * Overall 548 unique values
 * Represent quantities w.r.t. the corresponding unit value (Stück, Kilogramm, Centimeter, etc.) of each record
 * Represent numbers but have to be seen as nominals (because there are not only values like "30" but also like "2X50")
-* 
+
+### Values w.r.t. unit types:
+* **ST:**
+* **P:** 
+* **G:**
+* **KG:**
+* **ML:**
+* **L:**
+* **CM:**
+* **M:**
 
 
 ## Generic Product
