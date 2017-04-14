@@ -1,3 +1,5 @@
+**NOTE:** This page can be used to list some ideas that might be interesting (but don't forget to discuss them in our meetings)
+
 ## train.csv
 * Because of the flexible pricing, have a look at the mean and max difference for single products or product types. Are there any stable product types? Are there products that differ a lot over time?
 * Check the most popular and most unpopular products (= products with min/max total number of order)
