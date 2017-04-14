@@ -64,9 +64,9 @@ As you can see in the first table, this basically results from the unbalanced pr
 ### Values w.r.t. unit types:
 * **ST:** *202* unique values; contains *integers* and *nominals* (like "2X30"); contains 1 suspicious value: *"PAK"* (-> could be a wrong value indicating that it should be unit = "P")
 * **P:** *1*, *2*
-* **G:** *285* unique values; contains *integers*, *floats* and *nominals*  (like "3X10"); contains 1 suspicious value: "L   125" (in 128 records)
+* **G:** *285* unique values; contains *integers*, *floats* and *nominals*  (like "3X10"); contains 1 suspicious value: *"L   125"* (in 128 records)
 * **KG:** *1.5*, *1*, *5*
-* **ML:** *314* unique values; contains integers, floats and nominals  (like "3X10"); 
+* **ML:** *314* unique values; contains *integers*, *floats* and *nominals* (like "3X10"); 
 * **L:**
 * **CM:**
 * **M:**
