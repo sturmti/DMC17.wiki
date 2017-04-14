@@ -72,13 +72,13 @@ As you can see in the first table, this basically results from the unbalanced pr
 * **M:** *30*; *50*; *40*; *1X5*; *35*; *20*  
 
 ### Meaning of the nominals:
-* **First number:** represents the number of packets or pieces (= Integer) 
+* **First number:** represents the number of packages or pieces (= Integer) 
 * **Second number:** represents the quantity (depending on the unit this can be integer or float)
 
 ### Conclusion:
 We can create 2 features out of this by splitting up the nominals (e.g. "40X0.5"): 
-* **numberOfPackets:** Represents the first number of the nominals -> number of Packets of each product
-* **quantityByPacket:** Represents the second number of the nominals -> quantity w.r.t. the unit by each packet  
+* **numberOfPackages:** Represents the first number of the nominals -> number of packages of each product
+* **quantityByPackage:** Represents the second number of the nominals -> quantity w.r.t. the unit by each packages  
 
 **NOTE:** For records that only have a single number as value for the content feature, we should assume numberOfPackets = 1.
 
