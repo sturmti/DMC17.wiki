@@ -1,0 +1,53 @@
+## train.csv
+# train_V1.1.csv
+1. lineID
+2. day
+3. pid
+4. adFlag
+5. availability
+6. competitorPrice
+7. click
+8. basket
+9. order
+10. price
+11. revenue
+12. actionType
+13. quantity
+14. diffPriceCompetitorPrice
+15. ratioDiffPriceCompetitorPriceToPrice
+16. ratioDiffPriceCompetitorPriceToCompetitorPrice
+17. priceNorm
+18. competitorPriceNorm
+19. factorizedRelationPriceCustomerPrice
+20. hasRevenue
+
+
+# train_V1.0.csv
+1. lineID
+2. day
+3. pid
+4. adFlag
+5. availability
+6. competitorPrice
+7. click
+8. basket
+9. order
+10. price
+11. revenue
+
+## items.csv
+# items_V1.0.csv
+1. pid
+2. manufacturer
+3. group
+4. content
+5. unit
+6. pharmForm
+7. genericProduct
+8. salesIndex
+9. category
+10. campaignIndex
+11. rrp
+
+## class.csv
+# class_V1.0.csv
