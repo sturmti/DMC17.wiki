@@ -47,8 +47,8 @@ Unique values (with possible meaning):
 | absolute Dis |  1332256  | 19824 | 472390| 178    | 927879| 2613  |  272    | 591   |
 | relative Dis |  0.4834   | 0.0072| 0.1714| 0.0001 | 0.3367| 0.0009| 0.0001  | 0.0002|  
 
-**Problem:** Distribution is very unbalanced: "ST", "ML" and "G" together have a distribution of 0.992. 
-As you can see in the first table, this results from the unbalanced product offering. 
+**Problem:** The distribution is very unbalanced: "ST", "ML" and "G" together have a distribution of 0.9915. 
+As you can see in the first table, this basically results from the unbalanced product offering. The relative distributions in the 2 files are very similar which can be explained: the probability to interact (click, basket or order) with a "ST" product is way higher than with a "CM" product.
 
 * Solution #1: Transform (with the dependent features) KG to G, L to ML, M to CM and P to ST to reduce the number of unique values. **BUT:** It seems to be impossible to transform P to ST because we don't know how many pieces are in one box!
 * Solution #2: balance the distribution by grouping like: 
