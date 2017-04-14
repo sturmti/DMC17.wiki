@@ -1,3 +1,5 @@
+**NOTE:** This page should be used to list helpful insights/information about single features to get a better understanding of them.
+
 ## Availability
 Possible meaning of possible values:
 * 1 - is a sign for available in storage
