@@ -1,4 +1,4 @@
-**NOTE:** This page should be used to list helpful insights/information about single features to get a better understanding of them.
+**NOTE:** This page should be used to list helpful insights/information about single features to get a better understanding of our features.
 
 ## Availability
 Possible meaning of possible values:
