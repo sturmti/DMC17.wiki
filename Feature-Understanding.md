@@ -55,6 +55,13 @@ As you can see in the first table, this basically results from the unbalanced pr
   * **2 bins:** ST (0.4834) and notST (0.5166)
   * **3 bins:** ST (0.4834), ML (0.3367) and other (0.1799)  
 
+## Content
+### Values:
+* Overall 548 unique values
+* Represent quantities w.r.t. the corresponding unit value (Stück, Kilogramm, Centimeter, etc.) of each record
+* Represent numbers but have to be seen as nominals (because there are not only values like "30" but also like "2X50")
+* 
+
 
 ## Generic Product
 Höchstwahrscheinlich handelt es sich um ein Flag, das angibt, ob das Produkt ein Generikum ist. Generika sind "Nachahmer-Produkte", die von Firmen verkauft werden, die das entsprechende Präparat nicht erforscht haben, sobald der entsprechende Patentschutz abgelaufen ist. (Z.B. Acetylsalicylsäure (Aspirin) ist heutzutage auch in vielen anderen Medikamenten enthalten)
