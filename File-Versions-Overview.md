@@ -1,3 +1,5 @@
+**About:** Please use this page to document your created csv files. Simply list the contained column names in the right order.
+
 ## train.csv
 # train_V1.1.csv
 1. lineID
