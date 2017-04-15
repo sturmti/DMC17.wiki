@@ -55,7 +55,7 @@ As you can see in the first table, this basically results from the unbalanced pr
   * **2 bins:** ST (0.4834) and notST (0.5166)
   * **3 bins:** ST (0.4834), ML (0.3367) and other (0.1799)  
 * **Solution #3:** Remove records with values that have a too small distribution:  
-KG (178), CM (272), M (591), L (2613) 
+KG (178), CM (272), M (591), L (2613) --> remove 3654 records or 1041 records (only KG, CM & M)
 
 ## Content
 ### Values in general:
