@@ -54,7 +54,8 @@ As you can see in the first table, this basically results from the unbalanced pr
 * **Solution #2:** balance the distribution with binning (note: relative distribution of each bin in brackets): 
   * **2 bins:** ST (0.4834) and notST (0.5166)
   * **3 bins:** ST (0.4834), ML (0.3367) and other (0.1799)  
-* **Solution #3:** Remove records with values that have a too small distribution: KG (178), CM (272), M (591), L (2613) 
+* **Solution #3:** Remove records with values that have a too small distribution:  
+KG (178), CM (272), M (591), L (2613) 
 
 ## Content
 ### Values in general:
