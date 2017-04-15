@@ -29,5 +29,11 @@
 ## Based on: unit
 * **unit_is_ST:** Bins the unit feature into 2 bins: 0 and 1 (with 1 indicating: unit == "ST")
 * **unit_ST_ML_OTHER:** Bins the unit feature into 3 bins: "ST", "ML" and "OTHER"
+## Based on: content
+* **numberOfPackages:** Represents the first number of the nominals -> number of packages of each product
+* **quantityByPackage:** Represents the second number of the nominals -> quantity w.r.t. the unit by each packages
+
+
+
 
 # Based on trainItems.csv (join of train.csv and items.csv)
