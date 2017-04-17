@@ -7,6 +7,43 @@
 * **class.csv**
 
 # trainItems.csv
+## trainItems_v1.2.csv
+1. lineID
+2. day
+3. pid
+4. adFlag
+5. availability
+6. competitorPrice
+7. click
+8. basket
+9. order
+10. price
+11. revenue
+12. actionType
+13. quantity
+14. diffPriceCompetitorPrice
+15. ratioDiffPriceCompetitorPriceToPrice
+16. ratioDiffPriceCompetitorPriceToCompetitorPrice
+17. priceNorm
+18. competitorPriceNorm
+19. factorizedRelationPriceCustomerPrice
+20. hasRevenue
+21. meanPricePerProduct
+22. manufacturer
+23. group
+24. content
+25. unit
+26. pharmForm
+27. genericProduct
+28. salesIndex
+29. category
+30. campaignIndex
+31. rrp
+32. unit_is_ST
+33. unit_ST_ML_OTHER
+34. numberOfPackages
+35. quantityByPackage
+
 ## trainItems_v1.1.csv
 1. lineID
 2. day
@@ -84,6 +121,29 @@
 18. competitorPriceNorm
 19. factorizedRelationPriceCustomerPrice
 20. hasRevenue
+21. meanPricePerProduct
+
+## train_v1.1.csv
+1. lineID
+2. day
+3. pid
+4. adFlag
+5. availability
+6. competitorPrice
+7. click
+8. basket
+9. order
+10. price
+11. revenue
+12. actionType
+13. quantity
+14. diffPriceCompetitorPrice
+15. ratioDiffPriceCompetitorPriceToPrice
+16. ratioDiffPriceCompetitorPriceToCompetitorPrice
+17. priceNorm
+18. competitorPriceNorm
+19. factorizedRelationPriceCustomerPrice
+20. hasRevenue
 
 ## train_v1.0.csv
 1. lineID
@@ -99,6 +159,23 @@
 11. revenue
 
 # items.csv
+## items_v1.1.csv
+1. pid
+2. manufacturer
+3. group
+4. content
+5. unit
+6. pharmForm
+7. genericProduct
+8. salesIndex
+9. category
+10. campaignIndex
+11. rrp
+12. unit_is_ST
+13. unit_ST_ML_OTHER
+14. numberOfPackages
+15. quantityByPackage
+
 ## items_v1.0.csv
 1. pid
 2. manufacturer
