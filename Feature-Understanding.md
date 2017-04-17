@@ -1,7 +1,7 @@
 **NOTE:** This page should be used to list helpful insights/information about single features to get a better understanding of our features.
 
 ## Price
-# Relation between price and availability
+### Relation between price and availability
 |                              |     1    |     2    |     3   |    4   |
 | ---------------------------- | -------  | -------- | ------- | ------ |
 |  mean(price ~ availability)  |   13.63  |   15.84  |  17.21  | 16.56  |
