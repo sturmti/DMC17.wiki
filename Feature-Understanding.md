@@ -7,7 +7,16 @@
 |  mean(price ~ availability)  |   13.63  |   15.84  |  17.21  | 16.56  |
 | median(price ~ availability) |   9.85   |   11.01  |  13.12  | 12.43  |
 
-NOTE: *"price ~ availability"* means price dependent on availability
+NOTE: *"price ~ availability"* means price dependent on availability  
+
+**Quantiles:**  
+| Availability |  0%  | 25%  | 50%   |  75%  |  100%  |
+| ------------ | ---- | ---- | ----- | ----- | ------ |
+|      1       | 0.02 | 5.85 | 9.85  | 16.45 | 230.94 |
+|      2       | 0.04 | 6.90 | 11.01 | 18.81 | 340.64 |
+|      3       | 0.07 | 6.39 | 13.12 | 20.85 | 378.84 |
+|      4       | 1.28 | 6.00 | 12.43 | 20.15 | 230.94 |
+
 
 ## Availability
 Possible meaning of possible values:
