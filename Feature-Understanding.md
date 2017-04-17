@@ -2,10 +2,10 @@
 
 ## Price
 # Relation between price and availability
-|                              |     1    |     2    |     3    |    4    |
-| ---------------------------- | -------  | -------- | -------- | ------- |
-|  mean(price ~ availability)  | 13.63228 | 15.84315 | 17.20944 | 16.5556 |
-| median(price ~ availability) |   9.85   |   11.01  |  13.12   | 12.43   |
+|                              |     1    |     2    |     3   |    4   |
+| ---------------------------- | -------  | -------- | ------- | ------ |
+|  mean(price ~ availability)  |   13.63  |   15.84  |  17.21  | 16.56  |
+| median(price ~ availability) |   9.85   |   11.01  |  13.12  | 12.43  |
 
 NOTE: *"price ~ availability"* means price dependent on availability
 
