@@ -1,4 +1,4 @@
-**NOTE:** This page should be used to document the features that we've created.
+**NOTE:** This page should be used to describe the features that we've created.
 
 # Solely based on train.csv
 ## Based on: revenue, price
