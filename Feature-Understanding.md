@@ -134,6 +134,7 @@ However, these digits do not seem to be independent, since all possible combinat
 
 ## rrp
 * Official abbreviation for **"recommended retail price"**
-* Excerpt from Wikipedia:  
-"The ... recommended retail price ... of a product is the price at which the manufacturer recommends that the retailer sell the product. The intention was to help to standardise prices among locations.  
-While some stores always **sell at**, **or below**, the suggested retail price, others do so only when items **are on sale or closeout/clearance**."
+* **Excerpt from Wikipedia:**  
+*"The ... recommended retail price ... of a product is the price at which the manufacturer recommends that the retailer sell the product. The intention was to help to standardise prices among locations.  
+While some stores always **sell at**, **or below**, the suggested retail price, others do so only when items **are on sale or closeout/clearance**."*
+* **My thesis:** Although rrp is just a recommendation, the reseller sells the product for a price which is equal or less than the rrp. 
