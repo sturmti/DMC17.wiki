@@ -18,6 +18,9 @@ NOTE: *"price ~ availability"* means price dependent on availability
 |      3       | 0.07 | 6.39  | 13.12 | 20.85 | 378.84 |
 |      4       | 1.28 | 6.00  | 12.43 | 20.15 | 230.94 |
 
+### Conclusion
+This rough analysis shows that there might be a correlation between price and availability. Overall (although there are some exceptions) based on the mean, median and quantiles of the price w.r.t. the availability, there appears to be an increasing trend from availability level 1 to 3 and a decreasing trend from 3 to 4.
+
 
 ## Availability
 Possible meaning of possible values:
