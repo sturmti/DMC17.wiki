@@ -163,16 +163,16 @@ However, these digits do not seem to be independent, since all possible combinat
 While some stores always **sell at**, **or below**, the suggested retail price, others do so only when items **are on sale or closeout/clearance**."*  
 * **Possible assumptions/relations:**  
   1. Although rrp is just a recommendation, the reseller always sells the product for a price which is **equal or less** the rrp but is never **higher**. Based on this assumption, the rrp can be seen as the **highest possible price for a product** that the reseller will use.  
-**Analysis Result:** This assumption **does NOT hold entirely**. However, for the majority of the data (~ 98.81%) it holds:  
+**Analysis Result:** This assumption **does NOT hold entirely**. However, for the majority of the data (~ 98.81%) it holds (see next table).
+
+  2. There might be a relation between price and availability: The less products are available, the less they will cost because the retailer tries to achieve clearance of this product.  
+**Analysis Result:** It appears that this assumption holds for availability = 4 (not for 1 to 3). See chapter "Price" for more details. 
 
 |                                | (rrp - price) > 0 | (rrp - price) = 0 | (rrp - price) < 0 |
 | ------------------------------ | ----------------- | ----------------- | ----------------- |
 | abs. distribution: rrp - price |      2703872      |       19284       |        32847      | 
-| rel. distribution: rrp - price |      0.9811       |       0.007       |       0.0119      |  
+| rel. distribution: rrp - price |      0.9811       |       0.007       |       0.0119      |
 
-
-  2. There might be a relation between price and availability: The less products are available, the less they will cost because the retailer tries to achieve clearance of this product.  
-**Analysis Result:** It appears that this assumption holds for availability = 4 (not for 1 to 3). See chapter "Price" for more details. 
 * **Data insights:**  
   * **Comparison price & rrp:** The first of the above assumptions holds for the reseller. The **price** is not only **never higher** but, even more important, **always lower** than the **rrp**.
   * **Comparison competitorPrice & rrp:** 
