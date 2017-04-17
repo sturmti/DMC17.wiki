@@ -1,5 +1,14 @@
 **NOTE:** This page should be used to list helpful insights/information about single features to get a better understanding of our features.
 
+## Price
+# Relation between price and availability
+|                              |     1    |     2    |     3    |    4    |
+| ---------------------------- | -------  | -------- | -------- | ------- |
+|  mean(price ~ availability)  | 13.63228 | 15.84315 | 17.20944 | 16.5556 |
+| median(price ~ availability) |   9.85   |   11.01  |  13.12   | 12.43   |
+
+NOTE: *"price ~ availability"* means price dependent on availability
+
 ## Availability
 Possible meaning of possible values:
 * 1 - is a sign for available in storage
