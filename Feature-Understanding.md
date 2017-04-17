@@ -47,6 +47,11 @@ Average of day:
 
 Furthermore you can observe that there is an advertisement in ~ 35% of the available products, but less than 10% for each of the other availability status.
 
+## Competitor Price
+### Missing Values
+* In training set 100.687 lines have no competitorPrice --> 3,65%
+* In test set 38.005 lines have no competitorPrice --> 3,14%
+*
 
 ## Unit
 
@@ -109,6 +114,18 @@ We can create 2 features out of this by splitting up the nominals (e.g. "40X0.5"
 
 **NOTE:** For records that only have a single number as value for the content feature, we should assume numberOfPackets = 1.
 
+## Pharm Form
+### Values in General
+* 278 unique values
+* most often are TAB, CRE, KAP
+* Case-sensitive --> need to join e.g. Tab & TAB
+ 
+### Missing Values
+* 2327 out of 22035 items have no pharmForm
+* Especially items with content "1" or "2" and unit "ST" tend to be more often of undefined pharmForm
+* 97% of the items with missing pharmForm have a salesIndex of "53" whereas just 55,7% of the items with maintained pharmForm have a salesIndex of "53"
+* Items with missing pharmForm Value are not homogenous and should not be handled as own pharmForm
+
 ## Generic Product
 Höchstwahrscheinlich handelt es sich um ein Flag, das angibt, ob das Produkt ein Generikum ist. Generika sind "Nachahmer-Produkte", die von Firmen verkauft werden, die das entsprechende Präparat nicht erforscht haben, sobald der entsprechende Patentschutz abgelaufen ist. (Z.B. Acetylsalicylsäure (Aspirin) ist heutzutage auch in vielen anderen Medikamenten enthalten)
 
@@ -155,6 +172,33 @@ However, these digits do not seem to be independent, since all possible combinat
 * **7+8:** 34 diff values out of 60 (only 2 have more than 500 entries, 12 more than 100 entries)
 * **5+6:** 53 diff values (expected possible would be 195)
 * **1+2+3+4:** 87 diff values (from 336 possible = 21*16)
+
+## Category
+### Values in General
+* Main Shop Category
+* 409 unique integer values
+
+### Missing Values
+* 4627 items have no category value
+* Items with missing category value are not very different from rest of data set except for the pharmForm: 
+
+ | PharmForm Value | Percentage of Maintained Items | Percentage of Items with missing Category |
+ | --------------- | ------------------------------ | ----------------------------------------- |
+ | - | 9,725% | 13,702% |
+ | KAP | 6,118% | 8,537% |
+ | CRE | 7,456% | 5,187% |
+ | TAB | 9,817% | 5,079% |
+ 
+
+## Campaign Index
+ |     Value     |     Absolute    |   Relative   | 
+ | ------------ | --------- | ----- |
+ | A |  350  | 1,588% | 
+ | B |  738   | 3,349% |
+ | C |  250   | 1,135% |
+ | - |  20697   | 93,93% | 
+
+* **Missing Values** in this case can be an indication for no campaign and should therefore be handled as own group (e.g. "NONE").
 
 ## rrp
 * rrp is the official abbreviation for **"recommended retail price"**
