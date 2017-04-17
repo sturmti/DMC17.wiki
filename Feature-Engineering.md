@@ -35,9 +35,11 @@
 ## Based on: content
 * **numberOfPackages:** Represents the first number of the nominals -> number of packages of each product  **(NOTE: currently holds also the 2 strange values "PAL" and "L 125")**
 * **quantityByPackage:** Represents the second number of the nominals -> quantity w.r.t. the unit by each packages  **(NOTE: currently holds also the 2 strange values "PAL" and "L 125")**
-## Based on: rrp  
+## Based on: rrp, price, competitorPrice  
 * **rrpNorm:** Normalized rrp  
 (= rrp/max(rrp))
+* **diff_rrp_price:** absolute difference between rrp and price (= rrp - price)
+* **diff_rrp_competitorPrice:** absolute difference between rrp and competitorPrice (= rrp - competitorPrice)
 
 
 
