@@ -9,7 +9,7 @@
 
 NOTE: *"price ~ availability"* means price dependent on availability  
 
-**Quantiles:**  
+**Price Quantiles w.r.t. Availability:**  
 
 | Availability |  0%  |  25%  |  50%  |  75%  |  100%  |
 | ------------ | ---- | ----- | ----- | ----- | ------ |
