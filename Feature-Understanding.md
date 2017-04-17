@@ -21,6 +21,8 @@ NOTE: *"price ~ availability"* means price dependent on availability
 ### Conclusion
 This rough analysis shows that there might be a correlation between price and availability. Overall (although there are some exceptions) based on the mean, median and quantiles of the price w.r.t. the availability, there appears to be an increasing trend from availability levels 1 to 3 and a decreasing trend from 3 to 4.
 
+### Further Analysis
+We should have a look at these trends on a more detailed level (e.g. based on pid or product group) and combined with other features.
 
 ## Availability
 Possible meaning of possible values:
