@@ -133,10 +133,11 @@ However, these digits do not seem to be independent, since all possible combinat
 * **1+2+3+4:** 87 diff values (from 336 possible = 21*16)
 
 ## rrp
-* Official abbreviation for **"recommended retail price"**
+* rrp is the official abbreviation for **"recommended retail price"**
 * **Excerpt from Wikipedia:**  
 *"The ... recommended retail price ... of a product is the price at which the manufacturer recommends that the retailer sell the product. The intention was to help to standardise prices among locations.  
-While some stores always **sell at**, **or below**, the suggested retail price, others do so only when items **are on sale or closeout/clearance**."*
-* **My thesis:**  
-Although rrp is just a recommendation, the reseller sells the product for a price which is **equal or less** the rrp but is never **higher**.  
---> **Train data review:** 
+While some stores always **sell at**, **or below**, the suggested retail price, others do so only when items **are on sale or closeout/clearance**."*  
+* **Possible assumption:**  
+Although rrp is just a recommendation, the reseller allways sells the product for a price which is **equal or less** the rrp but is never **higher**. Based on this assumption, the rrp can be seen as the highest possible price for a product that the reseller will use. 
+* **Data insights:**  
+  * **Comparison price & rrp:** The above assumption holds for the reseller. The **price** is not only **never higher** but, even more important, **always lower** than the **rrp**.
