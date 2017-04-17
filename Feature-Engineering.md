@@ -22,6 +22,9 @@
 (= competitorPrice/max(competitorPrice))
 * **factorizedRelationPriceCustomerPrice:** Indicates the relation between price and competitor price (e.g. price < competitorPrice) with 3 corresponding ordered factors: "lower", "equal", "higher" (and NA if either price or competitor is NA)
 
+## Based on: price and pid
+* **meanPricePerProduct**: mean price for each product (= for each pid) over time
+
 ## Based on: pid
 * **Frequently bought products:** Think about how to calculate frequently bought items. (Was the Products bought during the last three days?)
 
