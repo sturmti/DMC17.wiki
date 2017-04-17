@@ -51,7 +51,9 @@ Furthermore you can observe that there is an advertisement in ~ 35% of the avail
 ### Missing Values
 * In training set 100.687 lines have no competitorPrice --> 3,65%
 * In test set 38.005 lines have no competitorPrice --> 3,14%
-*
+* PIDs can have lines with and without competitorPrice --> changes over time
+* Days can have lines with and without competitorPrice --> depends on product
+* No real specialties about lines with missing competitor price except that they are a little bit more often "Click-lines"
 
 ## Unit
 
