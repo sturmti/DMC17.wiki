@@ -1,0 +1,2 @@
+In order to generate a baseline for our regression problem, we used the Default Model within the Cross Validation operator. As a mean of measuring the performance, we applied the root mean squared error (RMSE).
+We observed that the median (= 0.00) performed slightly worse than the average (= 3.75); latter yielded a **RMSE of 10.238**. 
