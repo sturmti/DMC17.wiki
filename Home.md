@@ -14,5 +14,6 @@ to analyze and prepare the data
 ### Data Mining and Interpretation
 to analyze and compare different Mining techniques, combinations and ensembles and to validate, change or dismiss assumptions from the previous task.
 - [Two step approach](https://github.com/sturmti/DMC17/wiki/Two-Step-Approach:-Classification-and-Regression)
+- [Baseline](https://github.com/sturmti/DMC17/wiki/Baseline)
 
 
