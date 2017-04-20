@@ -223,3 +223,22 @@ While some stores always **sell at**, **or below**, the suggested retail price, 
   * **Comparison price & rrp:** The first of the above assumptions holds for the reseller. The **price** is not only **never higher** but, even more important, **always lower** than the **rrp**.
   * **Comparison competitorPrice & rrp:** 
   * **Correlation between availability & price:** 
+
+## TOP Revenue Products - Insights
+In general wie should keep in mind that ~3.100 of our ~22.000 products are never sold. Thus, 14% of all products never give any revenue!
+
+Some insights about the TOP 5 Products giving the highest total revenue:
+
+|  PID  | Total Revenue |   Single Price   | Sold x times | Rank | Sold in x transactions | Rank |
+| ----- | ------------- | ---------------- | ------------ | ---- | ---------------------- | ---- |
+| 16641 |  ~115.400,00  | 18,70 (expens.)  |    ~6.200    |  6th |         ~4.900         |  2nd |
+| 17226 |   ~89.300,00  | 25,19 (expens.)  |    ~3.500    | 16th |         ~2.100         | 22nd |
+|  2491 |   ~60.200,00  |  2,70 (cheap)    |   ~22.300    |  1st |         ~8.500         |  1st |
+| 17316 |   ~59.100,00  | 35,05 (expens.)  |    ~1.700    | 52th |         ~1.500         | 39th |
+| 12940 |   ~56.000,00  | 24,09 (expens.)  |    ~2.300    | 34th |         ~1.500         | 43th |
+
+Though the most expensive products have a Single Price of 375,- (which is obviously much more than our TOP5 Products), they are nearly never sold. Many of the most expensive products are only sold a few times. Thus, the Rank of the Single Price is not given here - it is very high for all of this products :).
+
+All these insights are based on the Training Set as we do not have the required data in the Test Set.
+
+Fun Fact: We have one Product (PID 2655) which is clicked very ofen but is sold very rarely.
