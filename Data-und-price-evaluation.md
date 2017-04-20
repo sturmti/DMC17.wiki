@@ -1,0 +1,7 @@
+Date
+
+Price
+
+Trends
+
+Weekfeature
