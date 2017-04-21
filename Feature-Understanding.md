@@ -175,13 +175,7 @@ However, these digits do not seem to be independent, since all possible combinat
 * **5+6:** 53 diff values (expected possible would be 195)
 * **1+2+3+4:** 87 diff values (from 336 possible = 21*16)
 
-### Analysis of two-step approach
-1) Assumption: division of the overal problem into a classification and a regression step will improve the forecasting result
-
---> Not yet verified
-
-
-### Analysis of attribute "group"
+### Analysis
 1) Assumption - REJECTED: Die Informationen aus den unterschiedlichen Digits der Produktgruppe können in unterschiedlicher Höhe die Prognosegenauigkeit beeinflussen --> i.e. extracting the most relevant ones and removing the rest could lead to a better classification of revenue (TRUE, FALSE)  
 2) Assumption - TBD: Die Klassifizierung oder Regression wird besser, wenn ich die Produktgruppen nach Häufigkeit des Auftretens einteile --> i.e Die Häufigkeit von Gruppen ("Dauerbrenner", "Sonderfälle", ...) kann die Prognosegenauigkeit beeinflussen
 3) Assumption - PARTIALLY REJECTED: Die Produktgruppe sagt etwas über das Medikament (z.B. Wirkstoff) aus, und daraus ließe sich etwas über die Krankheit sagen? ... Ist ein Effekt auf die Klassifizierung denkenswert?
