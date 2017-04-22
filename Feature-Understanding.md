@@ -29,8 +29,8 @@ Some examples:
 * pids: **344, 345, 346**
 * pids: **180, 181, 182, 183**
 
-**Thesis:** These records might be incorrect records or just very similar products.
-**Results:** These products (at least the 4 examples above) have different means for quantity and price (in the joined data set). So these **might not be incorrect (=doubled) records**!
+**Thesis:** These records might be incorrect records or just very similar products.  
+**Result:** These products (at least the 4 examples above) have different means for quantity and price (in the joined data set). So these **might not be incorrect (=doubled) records**!
 
 Furthermore, we also have products which have exactly the same value for each feature in the items.csv and only have different rrps (and pids). These products might be variations of a certain "base product". 
 An example:
