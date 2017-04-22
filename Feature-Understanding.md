@@ -169,7 +169,7 @@ The ***train data*** contains the following **additional product groups**:
 The ***class data*** **does not contain any additional groups** that are not contained in the train data.
 
 **HOWEVER:**  
-It makes more sense to have a look at that in a more detailed way. See section "Unique Values Comparison between train & class data" under chapter "Pid" for a more detailed insight. 
+It makes more sense to have a look at that in a more detailed way. See section *"Unique Values Comparison between train & class data"* under chapter *"Pid"* for a more detailed insight. 
 
 ### Observations
 
