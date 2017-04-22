@@ -1,5 +1,18 @@
 **NOTE:** This page should be used to list helpful insights/information about single features to get a better understanding of our features.
 
+## Pid
+### Unique Values Comparison between train & class data
+--> Train data contains **21,928** unique pids  
+--> Class data contains only **20,525** unique pids (so **1,403 pids less**)
+
+* Train data contains **1503** unique pids that are not contained in the class data
+* Class data contains **100** unique pids that are not contained in the train data
+
+**Next Steps / Open Issues:**  
+So we should think about 2 things:  
+* It might be the best to just **remove the records that are only contained in the train data set** (overall 1503 products).
+* We have to think about how we have to **handle the 100 products that are only contained in the class data set**. We might have to predict the sold quantity for them based on products that are similar to them.
+
 ## Price
 ### Relation between price and availability
 |                              |     1    |     2    |     3   |    4   |
