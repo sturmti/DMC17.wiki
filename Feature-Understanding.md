@@ -13,7 +13,7 @@ So we should think about 2 things:
 * It might be the best to just **remove the records that are only contained in the train data set** (overall 1503 products).
 * We have to think about how we have to **handle the 100 products that are only contained in the class data set**. We might have to predict the sold quantity for them based on products that are similar to them.
 
-### Same Products (with different size) & very similar products
+### Same Products (but with different sizes) & very similar products
 By simply looking at the item data, it's pretty obvious that we have (a lot) of products that are basically the same but differ in size. Their pids also follow directly after each other, so it's also pretty likely that they got inserted in the system together/right after each other (as you would do with different sizes of the same product).  
 For example you can have a look at the following items:
 
