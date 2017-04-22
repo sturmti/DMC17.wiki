@@ -154,6 +154,23 @@ Ideas for the meaning of the group could be a product group in terms of main pro
 or the combination of different acronyms stands for some other general information about the product group. 
 However, these digits do not seem to be independent, since all possible combinations would be 1Mio possibilities and we 'only' observe 522 different groups. 
 
+### Unique Values Comparison between train & class data
+* The **train data** (joined with the items data) contains **533** different product groups.
+* The **class data** (also joined with the items data) contains only **527** different product groups.
+
+The ***train data*** contains the following **additional product groups**:
+* **11OK0EOZ**
+* **17OK**
+* **14OZ11**
+* **1DOI4FOH**
+* **11OSF0OK**
+* **18OZ0**  
+
+The ***class data*** **does not contain any additional groups** that are not contained in the train data.
+
+**HOWEVER:**  
+It makes more sense to have a look at that in a more detailed way. See section "Unique Values Comparison between train & class data" under chapter "Pid" for a more detailed insight. 
+
 ### Observations
 
 * **"2G" vs "18OI0EOI"**: 2 digits min, 8 digits max
