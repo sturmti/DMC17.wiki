@@ -14,14 +14,14 @@ So we should think about 2 things:
 * We have to think about how we have to **handle the 100 products that are only contained in the class data set**. We might have to predict the sold quantity for them based on products that are similar to them.
 
 ### Same Products (with different size) & very similar products
-By simply looking at the item data, it's pretty obvious that we have (a lot) of products that are basically the same but differ in size. Their pids also follow directly after each other, so it's also pretty likely that they got inserted in the system together/right after each other (as you would do with different sizes of the same product).
+By simply looking at the item data, it's pretty obvious that we have (a lot) of products that are basically the same but differ in size. Their pids also follow directly after each other, so it's also pretty likely that they got inserted in the system together/right after each other (as you would do with different sizes of the same product).  
 For example you can have a look at the following items:
 
 * pids: **316, 317, 318:** Must be the same product with different package sizes (30, 60 and 120 pieces per product)
 * pids: **293, 294, 295:** Must be the same product with different package sizes (20, 50 and 100 pieces per product)
 * pids: **254, 255:** Must be the same product with different package sizes (10 and 20 pieces per product)
 
-However, surprisingly, the set also contains products that have exactly the same value for each feature in the items.csv (also the rrp is exactly the same) but have a different pid.
+However, surprisingly, the set also contains products that have exactly the same value for each feature in the items.csv (also the rrp is exactly the same) but have a different pid.  
 Some examples:
 
 * pids: **242, 243, 244**
@@ -32,7 +32,7 @@ Some examples:
 **Thesis:** These records might be incorrect records or just very similar products.  
 **Result:** These products (at least the 4 examples above) have different means for quantity and price (in the joined data set). So these **might not be incorrect (=doubled) records**!
 
-Furthermore, we also have products which have exactly the same value for each feature in the items.csv and only have different rrps (and pids). These products might be variations of a certain "base product". 
+Furthermore, we also have products which have exactly the same value for each feature in the items.csv and only have different rrps (and pids). These products might be variations of a certain "base product".  
 An example:
 
 * pids: **290, 291, 292**
