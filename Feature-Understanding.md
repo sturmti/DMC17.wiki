@@ -68,6 +68,24 @@ This rough analysis shows that there might be a correlation between price and av
 ### Further Analysis
 We should have a look at these trends on a more detailed level (e.g. based on pid or product group) and combined with other features.
 
+## AdFlag
+Shows if an item is part of an advertising campaign. That is true in 31,8% of our training lines and 33,4% of our test lines.
+
+**Advertisement has large influence on whether a product is bought:**
+
+ |     | Advertising | No Advertising |
+ | --- | ----------- | -------------- |
+ |Click| 44,4% | 63,5% |
+ |Basket| 23,3% | 14% |
+ |Order| 32,2% | 22,5% |
+
+**As a consequence of that an advertisement increases the mean quantity:**
+
+ |               | Advertising | No Advertising |
+ | ------------- | ----------- | -------------- |
+ | Mean Quantity | 0,431 | 0,317 |
+
+
 ## Availability
 Possible meaning of possible values:
 * 1 - is a sign for available in storage
