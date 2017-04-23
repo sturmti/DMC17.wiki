@@ -109,6 +109,16 @@ Average of day:
 
 Furthermore you can observe that there is an advertisement in ~ 35% of the available products, but less than 10% for each of the other availability status.
 
+For many products the availability state does not change over time:
+15000 products have always the same availability state
+- 7900 times state 1
+- 5700 times state 2
+- 1300 times state 3
+- 100 times state 4
+
+For product groups there is no clear trend ... only groups with a few members have always the same availability state or a low standard deviation, but this is no group effect
+
+
 ## Competitor Price
 ### Missing Values
 * In training set 100.687 lines have no competitorPrice --> 3,65%
