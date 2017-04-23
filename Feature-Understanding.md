@@ -315,8 +315,6 @@ While some stores always **sell at**, **or below**, the suggested retail price, 
   * **Correlation between availability & price:** 
 
 ## TOP Revenue Products - Insights
-In general wie should keep in mind that ~3.100 of our ~22.000 products are never sold. Thus, 14% of all products never give any revenue!
-
 Some insights about the TOP 5 Products giving the highest total revenue:
 
 |  PID  | Total Revenue |   Single Price   | Sold x times | Rank | Sold in x transactions | Rank |
@@ -329,6 +327,12 @@ Some insights about the TOP 5 Products giving the highest total revenue:
 
 Though the most expensive products have a Single Price of 375,- (which is obviously much more than our TOP5 Products), they are nearly never sold. Many of the most expensive products are only sold a few times. Thus, the Rank of the Single Price is not given here - it is very high for all of this products :).
 
+We have 82 products that have a orderRatio of 1 (so every time they occur in the training set its an order transaction). The sum of lines in which they occur is between 1 and 5.
+
 All these insights are based on the Training Set as we do not have the required data in the Test Set.
 
 Fun Fact: We have one Product (PID 2655) which is clicked very ofen but is sold very rarely.
+
+## LOW Revenue Products - Insights
+In general wie should keep in mind that ~3.100 of our ~22.000 products are never sold. Thus, 14% of all products never give any revenue!
+
