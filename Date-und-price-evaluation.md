@@ -27,4 +27,3 @@ The highest price was identifed by product with pid 20002 = 378.84
 
 ## Trends
 
-## Weekfeature
