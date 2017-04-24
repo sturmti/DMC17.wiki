@@ -55,6 +55,8 @@ If you count the lines with order=1 for every of the 7 values, then you get the 
 * 6: **0.154** (absolute: 108887)
 * 7: **0.135** (absolute: 94964)
 
+**Next Steps:**  
+We could also have a look at the relative distribution of clicks, baskets and overall actions.
 
 ## Price
 ### Relation between price and availability
