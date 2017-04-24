@@ -208,7 +208,7 @@ We can create 2 features out of this by splitting up the nominals (e.g. "40X0.5"
 * most often are TAB, CRE, KAP
 * Case-sensitive --> need to join e.g. Tab & TAB
 * Darreichungsform:http://www.ifaffm.de/mandanten/1/documents/02_ifa_anbieter/richtlinien/IFA-Richtlinien_Darreichungsformen.pdf
---> Aggregation verschiedener Werte
+* Aggregation on pharmForm Groups based on physical condition --> Further features may be possible.
  
 ### Missing Values
 * 2327 out of 22035 items have no pharmForm
