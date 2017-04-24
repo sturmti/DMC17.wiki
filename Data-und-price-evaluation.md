@@ -10,10 +10,17 @@ The highest turnover was generated between day 33-35.
 The lowest turnover was generated between day 15-17 and 22-24.
 
 ## Price
-### prescription requirement items
--- price is stabel over time
-### non prescription requirement items
+The price is individual for every product.
 
-Trends
+After the analysis it is conspicuous that many products have a stable price over the wohle 3 months.
+This let be to suggest that this products are prescription requiremen.
 
-Weekfeature
+For the biggest portion of the products the price is fluctuating. 
+With focus on the day item the price will increase ...
+
+The lowest price was identified by product with pid 7754 = 0.20
+The highest price was identifed by product with pid 20002 = 378.840
+
+## Trends
+
+## Weekfeature
