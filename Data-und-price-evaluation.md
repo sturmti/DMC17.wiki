@@ -20,10 +20,10 @@ There are some identifier for up- and downward the price, how (day and adflag)
 With focus on the day history item there is a random price up- and downward. 
 
 For the low price products the fluctuating are in a low range.
-But for high price products how pid: 8918 the fluctuating range is between 50.010 - 64.680.
+But for high price products how pid: 8918 the fluctuating range is between 50.01 - 64.68.
 
 The lowest price was identified by product with pid 7754 = 0.20
-The highest price was identifed by product with pid 20002 = 378.840
+The highest price was identifed by product with pid 20002 = 378.84
 
 ## Trends
 
