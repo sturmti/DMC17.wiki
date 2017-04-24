@@ -43,6 +43,18 @@ An example:
 * New Feature: We could introduce a new feature for at least the products of the first case which indicates if the products are the same product (and only differ in size)
 * Why are there so very similar products? What could this be?
 
+# Day
+## Weekday
+I created the feature weekday based on day (values: 1, 2, 3, 4, 5, 6, 7).  
+If you count the lines with order=1 for every of the 7 values, then you get the following relative (absolute) values (absolute sum = 705090):  
+* 1: 0.116 (absolute: 82082)
+* 2: 0.09 (absolute: 63677)
+* 3: 0.164 (absolute: 115752)
+* 4: 0.172 (absolute: 121246)
+* 5: 0.168 (absolute: 118482)
+* 6: 0.154 (absolute: 108887)
+* 7: 0.135 (absolute: 94964)
+
 
 ## Price
 ### Relation between price and availability
