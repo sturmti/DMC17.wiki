@@ -10,7 +10,7 @@ to analyze and prepare the data
 - [Feature Engineering](https://github.com/sturmti/DMC17/wiki/Feature-Engineering)
 - [Feature Understanding](https://github.com/sturmti/DMC17/wiki/Feature-Understanding)
 - [Preprocessing Ideas](https://github.com/sturmti/DMC17/wiki/Preprocessing-Ideas)
-- [Date and Price evaluation](https://github.com/sturmti/DMC17/wiki/Data-und-price-evaluation)
+- [Date and Price evaluation](https://github.com/sturmti/DMC17/wiki/Date-und-price-evaluation)
 
 ### Data Mining and Interpretation
 to analyze and compare different Mining techniques, combinations and ensembles and to validate, change or dismiss assumptions from the previous task.
