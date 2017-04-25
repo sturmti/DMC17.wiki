@@ -317,6 +317,7 @@ Results (so far):
  | - |  20697   | 93,93% | 
 
 * **Missing Values** in this case can be an indication for no campaign and should therefore be handled as own group (e.g. "NONE").
+* Maybe this is related to "Abgabekategorien" - https://de.wikipedia.org/wiki/Abgabekategorie
 
 ## rrp
 * rrp is the official abbreviation for **"recommended retail price"**
