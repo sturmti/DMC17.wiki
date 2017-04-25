@@ -16,8 +16,9 @@ After the analysis it is conspicuous that many products have a stable price over
 This let be to suggest that this products are prescription requiremen.
 
 For the biggest portion of the products the price is fluctuating. 
-There are some identifier for up- and downward the price, how (day and adflag)
-With focus on the day history item there is a random price up- and downward. 
+There are some identifier for up- and downward the price, how day, adflag, etc.
+With focus on the day history item there is a random price up- and downward.
+When we choose that day 1 = monday, day 2 = thusday and so on, no 
 
 For the low price products the fluctuating are in a low range.
 But for high price products how pid: 8918 the fluctuating range is between 50.01 - 64.68.
