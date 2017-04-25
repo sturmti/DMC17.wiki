@@ -17,5 +17,6 @@ to analyze and compare different Mining techniques, combinations and ensembles a
 - [Two step approach](https://github.com/sturmti/DMC17/wiki/Two-Step-Approach:-Classification-and-Regression)
 - [Baseline](https://github.com/sturmti/DMC17/wiki/Baseline)
 - [Domain Specific Knowledge](https://github.com/sturmti/DMC17/wiki/Domain-Specific-Knowledge)
+- [Processes](https://github.com/sturmti/DMC17/wiki/Processes)
 
 
