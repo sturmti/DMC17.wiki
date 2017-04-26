@@ -1,4 +1,4 @@
-This chapter gives an overview of every Rapidminer process. A table, in order to describe the process shortly, is provided:
+This chapter gives an overview of Rapidminer process. A table, in order to describe the process shortly, is provided:
 
 | Category                          |                      |                                  |
 | ------------                      | -----------          | -------------                    |
