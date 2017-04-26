@@ -3,8 +3,10 @@ This chapter gives an overview of Rapidminer process. A table, in order to descr
 
 Instruction: 
 For every process in rapidminer, document the best result in the format below. 
-Start with the process # and name and the best RMSE Result and Accuracy
-Then answer the points 1) to 6) and conclude. What needs to be further investigated? What can be excluded?? Anything of importance.
+
+- Start with the process # and name and the best RMSE Result and Accuracy.
+- Then answer the points 1) to 6) and 
+- add a conclusion. What needs to be further investigated? What can be excluded?? Anything of importance.
 
 | Category                          |                      |                                  |
 | ------------                      | -----------          | -------------                    |
@@ -27,4 +29,5 @@ Best Result on top!!!
 4) Default Model
 5) No additional features
 6) All examples
+
 Conclusion: Still a lot of potential, i.e. two step approach?, different algorithms, features to be included. 
