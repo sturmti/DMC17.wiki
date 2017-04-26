@@ -32,3 +32,15 @@ Best Result on top!!!
 6) All examples
 
 **Conclusion: Still a lot of potential, i.e. two step approach?, different algorithms, features to be included.** (Daniel + Alex)
+
+
+## R1_10 Sliding Time Evaluation Batch Window --> RMSE 9,3
+1) Revenue
+2) Regr. only
+3) Batch Sliding Time Window with day attribute as role "batch"
+4) GBT (standard parameters)
+5) Original attributes (no generated features)
+6) Examples: All
+
+** Conclusion: Batch Sliding Time should be used.** with the "normal" sliding time Window-Operator the evaluation took for ages (I couldn't finish one single run on my machine.) It takes a day for training and the next day for testing. 
+** We should still check on how to adapt the operator / process to get the results for the third month!!** As requested by Heiko. An idea would be to use an attribute "month" as the batch operator.... or maybe week?
