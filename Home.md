@@ -18,5 +18,5 @@ to analyze and compare different Mining techniques, combinations and ensembles a
 - [Baseline](https://github.com/sturmti/DMC17/wiki/Baseline)
 - [Domain Specific Knowledge](https://github.com/sturmti/DMC17/wiki/Domain-Specific-Knowledge)
 - [Processes](https://github.com/sturmti/DMC17/wiki/Processes)
-
+- [Order Prediction Processes](https://github.com/sturmti/DMC17/wiki/Order-Prediction-Processes)
 
