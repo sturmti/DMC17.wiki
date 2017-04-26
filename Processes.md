@@ -17,12 +17,12 @@ For every process in rapidminer, document the best result in the format below.
 | (5) Input-Data - Feature choice | Which not included?  |                                  |
 | (6) Input-Data - Scope choice   | All [ ]              | Sample [ ] : Which?              |
 
-Result + Conlusion:
+Result + Conlusion
 ----------------------------
 
 Best Result on top!!!
 
-001 Baseline --> RMSE 10,2
+## 001 Baseline --> RMSE 10,2
 1) Revenue
 2) Regr only
 3) Crossfold Validation
@@ -30,4 +30,4 @@ Best Result on top!!!
 5) No additional features
 6) All examples
 
-Conclusion: Still a lot of potential, i.e. two step approach?, different algorithms, features to be included. 
+### Conclusion: Still a lot of potential, i.e. two step approach?, different algorithms, features to be included. 
