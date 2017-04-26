@@ -17,6 +17,8 @@ Baseline --> RMSE 10,2
 2) Regr only
 3) Crossfold Validation
 4) Default Model
+
 5.1) No additional features
+
 5.2) All examples
 Conclusion: Still a lot of potential, i.e. two step approach?, different algorithms, features to be included. 
