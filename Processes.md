@@ -1,5 +1,11 @@
 This chapter gives an overview of Rapidminer process. A table, in order to describe the process shortly, is provided:
 
+
+Instruction: 
+For every process in rapidminer, document the best result in the format below. 
+Start with the process # and name and the best RMSE Result and Accuracy
+Then answer the points 1) to 6) and conclude. What needs to be further investigated? What can be excluded?? Anything of importance.
+
 | Category                          |                      |                                  |
 | ------------                      | -----------          | -------------                    |
 | (1) Label                         | Revenue [ ]          | Quantity [ ]                     |
@@ -10,7 +16,9 @@ This chapter gives an overview of Rapidminer process. A table, in order to descr
 | (6) Input-Data - Scope choice   | All [ ]              | Sample [ ] : Which?              |
 
 Result + Conlusion:
+----------------------------
 
+Best Result on top!!!
 
 001 Baseline --> RMSE 10,2
 1) Revenue
