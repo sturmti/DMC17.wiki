@@ -17,3 +17,7 @@ For each question different features and different algorithms can be tried
 
 
 Disadvantage: errors in the first selection have an impact on the second step.
+
+## Third step: Predicting the amount of revenue per day (Trend Analysis)
+1) How does the revenue change over tim?
+2) Can we use this Trend Prediction to adapt the prediction?
