@@ -7,6 +7,7 @@ For every process in rapidminer, document the best result in the format below.
 - Start with the process # and name and the best RMSE Result and Accuracy.
 - Then answer the points 1) to 6) and 
 - add a conclusion. What needs to be further investigated? What can be excluded?? Anything of importance.
+- The intermediate results for the classification step are documented here: [Processes - Intermediate Results Classification](https://github.com/sturmti/DMC17/wiki/Processes---Intermediate-Results:-Classification).
 
 | Category                          |                      |                                  |
 | ------------                      | -----------          | -------------                    |
