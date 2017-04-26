@@ -30,4 +30,4 @@ Best Result on top!!!
 5) No additional features
 6) All examples
 
-### Conclusion: Still a lot of potential, i.e. two step approach?, different algorithms, features to be included. 
+### Conclusion: Still a lot of potential, i.e. two step approach?, different algorithms, features to be included. (Daniel + Alex)
