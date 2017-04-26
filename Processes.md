@@ -1,6 +1,6 @@
 This chapter gives an overview of every Rapidminer process. A table, in order to describe the process shortly, is provided:
 
-| Category                          | Standard             | Variations                       |
+| Category                          | Standardprocess      | Variations                       |
 | ------------                      | -----------          | -------------                    |
 | (1) Label                         | Revenue [ ]          | Quantity [ ]                     |
 | (2) Process                       | Regression [ ]       | Classification + Regression [ ]  |
