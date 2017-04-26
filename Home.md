@@ -12,11 +12,13 @@ to analyze and prepare the data
 - [Preprocessing Ideas](https://github.com/sturmti/DMC17/wiki/Preprocessing-Ideas)
 - [Date and Price evaluation](https://github.com/sturmti/DMC17/wiki/Date-und-price-evaluation)
 
-### Data Mining and Interpretation
+### Data Mining
 to analyze and compare different Mining techniques, combinations and ensembles and to validate, change or dismiss assumptions from the previous task.
 - [Processes - Results](https://github.com/sturmti/DMC17/wiki/Processes---Results)
-- [Process - Results Classification](https://github.com/sturmti/DMC17/wiki/Processes---Intermediate-Results:-Classification)
-- [Baseline](https://github.com/sturmti/DMC17/wiki/Baseline)
-- [Domain Specific Knowledge](https://github.com/sturmti/DMC17/wiki/Domain-Specific-Knowledge)
 - [Order Prediction Processes](https://github.com/sturmti/DMC17/wiki/Order-Prediction-Processes)
+- [Baseline](https://github.com/sturmti/DMC17/wiki/Baseline)
+
+### And Interpretation
+- [Domain Specific Knowledge](https://github.com/sturmti/DMC17/wiki/Domain-Specific-Knowledge)
+
 
