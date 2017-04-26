@@ -42,5 +42,5 @@ Best Result on top!!!
 5) Original attributes (no generated features)
 6) Examples: All
 
-** Conclusion: Batch Sliding Time should be used.** with the "normal" sliding time Window-Operator the evaluation took for ages (I couldn't finish one single run on my machine.) It takes a day for training and the next day for testing. 
-** We should still check on how to adapt the operator / process to get the results for the third month!!** As requested by Heiko. An idea would be to use an attribute "month" as the batch operator.... or maybe week?
+**Conclusion: Batch Sliding Time should be used.** with the "normal" sliding time Window-Operator the evaluation took for ages (I couldn't finish one single run on my machine.) It takes a day for training and the next day for testing. 
+**We should still check on how to adapt the operator / process to get the results for the third month!!** As requested by Heiko. An idea would be to use an attribute "month" as the batch operator.... or maybe week?
