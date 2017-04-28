@@ -45,6 +45,17 @@ Best Result on top!!!
 **Conclusion: Batch Sliding Time should be used.** with the "normal" sliding time Window-Operator the evaluation took for ages (I couldn't finish one single run on my machine.) It takes a day for training and the next day for testing. 
 **We should still check on how to adapt the operator / process to get the results for the third month!!** As requested by Heiko. An idea would be to use an attribute "month" as the batch operator.... or maybe week?
 
+R1_03_GBT --> RMSE 2,1
+
+| Category                          |                      |                                  |
+| ------------                      | -----------          | -------------                    |
+| (1) Label                         | Revenue [x]          | Quantity [ ]                     |
+| (2) Process                       | Regression only [x]  | Classification + Regression [ ]  |
+| (3) Evaluation                    | M1+M2 --> M3 [x]     | Other [ ] : Which?               | 
+| (4) Algorithm/Model               | GBT [x]              | Other [ ] : Which?               |
+| (5) Input-Data - Feature choice | Which not included?  |      -                           |
+| (6) Input-Data - Scope choice   | All [x]              | Sample [ ] : Which?              |
+
 
 R1_03_GBT_Quantity --> RMSE 4,752
 
@@ -57,3 +68,4 @@ R1_03_GBT_Quantity --> RMSE 4,752
 | (5) Input-Data - Feature choice | Which not included?  |      -                           |
 | (6) Input-Data - Scope choice   | All [x]              | Sample [ ] : Which?              |
 
+Conclusion: In comparison with the revenue approach, the quantity approach performs clearly worse!
