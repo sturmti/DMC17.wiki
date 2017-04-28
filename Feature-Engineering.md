@@ -44,7 +44,9 @@
 
 # Based on trainItems.csv (join of train.csv and items.csv)
 * **diff_rrp_price:** absolute difference between rrp and price (= rrp - price)
+* **ratio_diff_rrp_price_to_rrp:** relative difference between rrp and price (= (rrp - price)/rrp)
 * **diff_rrp_competitorPrice:** absolute difference between rrp and competitorPrice (= rrp - competitorPrice)
+* **ratio_diff_rrp_competitorPrice_to_rrp:** relative difference between rrp and competitorPrice (= (rrp - competitorPrice)/rrp)
 * **pricePerPiece:** price per piece (price / total number of pieces)
 * **competitorPricePerPiece:** competitorPrice per piece (competitorPrice / total number of pieces)
 * **rrpPerPiece:** rrp per piece (rrp / total number of pieces)
