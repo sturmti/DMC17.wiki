@@ -4,7 +4,6 @@
 ## Based on: revenue, price
 * **quantity:** quantity of ordered products, NA if action is click or basket  
 (= revenue / price)
-* **hasRevenue:** indicator if action has a revenue (holds exactly the same information as order --> might be irrelevant!)
 
 ## Based on: click, basket, order
 * **actionType:** indicates if the action was a click, basket or order in one single feature (values: "click", "basket", "order")
