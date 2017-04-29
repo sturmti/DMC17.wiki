@@ -33,14 +33,14 @@ Best Result on top!!!
 
 **Conclusion: Still a lot of potential, i.e. two step approach?, different algorithms, features to be included.** (Daniel + Alex)
 
-## R1_03_GBT --> RMSE 2,1
+## R1_03_GBT --> RMSE 0,827
 
 | Category                          |                      |                                  |
 | ------------                      | -----------          | -------------                    |
 | (1) Label                         | Revenue [x]          | Quantity [ ]                     |
 | (2) Process                       | Regression only [x]  | Classification + Regression [ ]  |
 | (3) Evaluation                    | M1+M2 --> M3 [x]     | Other [ ] : Which?               | 
-| (4) Algorithm/Model               | GBT [x]              | Other [ ] : Which?               |
+| (4) Algorithm/Model               | GBT [x] Number of trees: 40| Other [ ] : Which?               |
 | (5) Input-Data - Feature choice | Which not included?  |      -                           |
 | (6) Input-Data - Scope choice   | All [x]              | Sample [ ] : Which?              |
 
