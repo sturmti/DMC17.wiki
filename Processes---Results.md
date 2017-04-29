@@ -45,14 +45,14 @@ Best Result on top!!!
 | (6) Input-Data - Scope choice   | All [x]              | Sample [ ] : Which?              |
 
 
-R1_03_GBT_Quantity --> RMSE 4,752
+R1_03_GBT_Quantity --> RMSE 4,513
 
 | Category                          |                      |                                  |
 | ------------                      | -----------          | -------------                    |
 | (1) Label                         | Revenue [ ]          | Quantity [x]                     |
 | (2) Process                       | Regression only [x]  | Classification + Regression [ ]  |
 | (3) Evaluation                    | M1+M2 --> M3 [x]     | Other [ ] : Which?               | 
-| (4) Algorithm/Model               | GBT [x]              | Other [ ] : Which?               |
+| (4) Algorithm/Model               | GBT [x] Number of trees: 25 | Other [ ] : Which?               |
 | (5) Input-Data - Feature choice | Which not included?  |      -                           |
 | (6) Input-Data - Scope choice   | All [x]              | Sample [ ] : Which?              |
 
