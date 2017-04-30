@@ -24,9 +24,13 @@
 ## Based on: price and pid
 * **meanPricePerProduct**: mean price for each product (= for each pid) over time
 
+## Based on: click, basket, order and pid
+* **productOrderCounter**: Number of order transactions with a certain product in train data
+* **orderRatio**: productOrderCounter/productActionCounter
+
 ## Based on: pid
 * **Frequently bought products**: Think about how to calculate frequently bought items. (Was the Products bought during the last three days?)
-* **productActionCounter**: Number of transactions (click, basket, order) with a product in train data
+* **productActionCounter**: Number of transactions (click, basket, order) with a certain product in train data
 
 # Solely based on items.csv
 ## Based on: unit
