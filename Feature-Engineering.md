@@ -25,7 +25,8 @@
 * **meanPricePerProduct**: mean price for each product (= for each pid) over time
 
 ## Based on: pid
-* **Frequently bought products:** Think about how to calculate frequently bought items. (Was the Products bought during the last three days?)
+* **Frequently bought products**: Think about how to calculate frequently bought items. (Was the Products bought during the last three days?)
+* **ProductActionCounter**: Number of transactions (click, basket, order) with a product in train data
 
 # Solely based on items.csv
 ## Based on: unit
