@@ -149,7 +149,7 @@ If you have a closer look at the customerPrice changes (as plots) for some of th
 <img src="https://github.com/sturmti/DMC17/blob/master/Pictures/plot_line_competitorPrice_over_Time_PID%3D15424.png" width="300">
 <img src="https://github.com/sturmti/DMC17/blob/master/Pictures/plot_line_competitorPrice_over_Time_PID%3D8864.png" width="300">
 
-### Strategies to handle these values:
+*Possible strategies to handle these values:*  
 * remove the 0 values and handle them as missing values
 * use the last or next given competitorPrice (whichever is the closest in time) 
 * use some average (mean or median) as a replacement
