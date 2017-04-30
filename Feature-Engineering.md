@@ -26,7 +26,7 @@
 
 ## Based on: click, basket, order and pid
 * **productOrderCounter**: Number of order transactions with a certain product in train data
-* **orderRatio**: productOrderCounter/productActionCounter
+* **productOrderRatio**: productOrderCounter/productActionCounter
 
 ## Based on: pid
 * **Frequently bought products**: Think about how to calculate frequently bought items. (Was the Products bought during the last three days?)
