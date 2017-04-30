@@ -141,6 +141,12 @@ For product groups there is no clear trend ... only groups with a few members ha
 * Days can have lines with and without competitorPrice --> depends on product
 * No real specialties about lines with missing competitor price except that they are a little bit more often "Click-lines"
 
+### Additional Missing Values
+In the train set, there are 976 entries (based on 84 unique PIDs) with customerPrice = 0. A price of 0€ is suspicious because it's of course way too low. 
+If you have a closer look at the customerPrice changes (as plots) for some of those 84 PIDs, then you can easily see that these 0 values must be the same as missing values:
+
+
+
 ## Unit
 
 Unique values (with possible meaning):
