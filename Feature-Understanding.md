@@ -141,11 +141,18 @@ For product groups there is no clear trend ... only groups with a few members ha
 * Days can have lines with and without competitorPrice --> depends on product
 * No real specialties about lines with missing competitor price except that they are a little bit more often "Click-lines"
 
-### Additional Missing Values
+### Additional Missing/Error Values
 In the train set, there are 976 entries (based on 84 unique PIDs) with customerPrice = 0. A price of 0€ is suspicious because it's of course way too low. 
-If you have a closer look at the customerPrice changes (as plots) for some of those 84 PIDs, then you can easily see that these 0 values must be the same as missing values:
+If you have a closer look at the customerPrice changes (as plots) for some of those 84 PIDs, then you can easily see that these 0 values are certainly outliers:
 
+<img src="https://github.com/sturmti/DMC17/blob/master/Pictures/plot_line_competitorPrice_over_Time_PID%3D10886.png" width="300">
+<img src="https://github.com/sturmti/DMC17/blob/master/Pictures/plot_line_competitorPrice_over_Time_PID%3D15424.png" width="300">
+<img src="https://github.com/sturmti/DMC17/blob/master/Pictures/plot_line_competitorPrice_over_Time_PID%3D8864.png" width="300">
 
+### Strategies to handle these values:
+* remove the 0 values and handle them as missing values
+* use the last or next given competitorPrice (whichever is the closest in time) 
+* use some average (mean or median) as a replacement
 
 ## Unit
 
