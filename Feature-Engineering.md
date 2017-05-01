@@ -32,6 +32,16 @@
 * **Frequently bought products**: Think about how to calculate frequently bought items. (Was the Products bought during the last three days?)
 * **productActionCounter**: Number of transactions (click, basket, order) with a certain product in train data
 
+## Based on: day
+* **date:** containing the date, based on: *day=1* <=> *date=2016-10-01*
+* **weekday_number:** indicator for weekday as numbers: 1 to 7
+* **weekday_name:** indicator for the name of the weekday based on date (e.g. "Monday")
+* **week:** indicator for week number: 1 to 13
+* **monthHalf:** indicator if first or second half of a month. Values: 1, 2. Classification based on official definition: first half from 1 to 15 and second half from 16 to rest of month
+* **month:** indicator of month number. Values: 1 to 3
+* **holiday:** indicator if given day is a holiday. Handled holidays: 2016-10-03, 2016-10-31, 2016-11-01, 2016-12-25, 2016-12-26
+* **weekend:** indicator if given day is on a weekend (= Saturday or Sunday)
+
 # Solely based on items.csv
 ## Based on: unit
 * **unit_is_ST:** Bins the unit feature into 2 bins: 0 and 1 (with 1 indicating: unit == "ST")
