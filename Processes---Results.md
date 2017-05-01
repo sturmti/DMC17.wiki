@@ -33,7 +33,7 @@ Best Result on top!!!
 
 **Conclusion: Still a lot of potential, i.e. two step approach?, different algorithms, features to be included.** (Daniel + Alex)
 
-## R1_03_GBT --> RMSE 0,682
+## R1_03_GBT --> RMSE 9,702
 
 | Category                          |                      |                                  |
 | ------------                      | -----------          | -------------                    |
@@ -41,19 +41,19 @@ Best Result on top!!!
 | (2) Process                       | Regression only [x]  | Classification + Regression [ ]  |
 | (3) Evaluation                    | M1+M2 --> M3 [x]     | Other [ ] : Which?               | 
 | (4) Algorithm/Model               | GBT [x] Number of trees: 40, number of bins: 25, maximal depth: 8| Other [ ] : Which?         |
-| (5) Input-Data - Feature choice | Which not included?  |      -                           |
+| (5) Input-Data - Feature choice | Which not included?  | actionType, basket, order, click, hasRevenue, quantity                         |
 | (6) Input-Data - Scope choice   | All [x]              | Sample [ ] : Which?              |
 
 
-R1_03_GBT_Quantity --> RMSE 4,513
+R1_03_GBT_Quantity --> RMSE 9,740
 
 | Category                          |                      |                                  |
 | ------------                      | -----------          | -------------                    |
 | (1) Label                         | Revenue [ ]          | Quantity [x]                     |
 | (2) Process                       | Regression only [x]  | Classification + Regression [ ]  |
 | (3) Evaluation                    | M1+M2 --> M3 [x]     | Other [ ] : Which?               | 
-| (4) Algorithm/Model               | GBT [x] Number of trees: 25 | Other [ ] : Which?               |
-| (5) Input-Data - Feature choice | Which not included?  |      -                           |
+| (4) Algorithm/Model               | GBT [x] Number of trees: 40, number of bins: 25, maximal depth: 8 | Other [ ] : Which?               |
+| (5) Input-Data - Feature choice | Which not included?  | actionType, basket, order, click, hasRevenue, revenue                          |
 | (6) Input-Data - Scope choice   | All [x]              | Sample [ ] : Which?              |
 
 Conclusion: In comparison with the revenue approach, the quantity approach performs clearly worse!
