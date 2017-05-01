@@ -250,6 +250,25 @@
 11. revenue
 
 # items.csv
+## items_v1.3.csv
+1. pid
+2. manufacturer
+3. group
+4. content           
+5. unit
+6. pharmForm
+7. genericProduct
+8. salesIndex         
+9. category
+10. campaignIndex
+11. rrp
+12. rrpNorm            
+13. unit_is_ST
+14. unit_ST_ML_OTHER
+15. numberOfPackages
+16. quantityByPackage  
+17. totalNumberOfPieces
+
 ## items_v1.1.csv
 1. pid
 2. manufacturer
