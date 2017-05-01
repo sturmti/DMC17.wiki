@@ -157,7 +157,41 @@
 21. rrp
 
 # train.csv
-## train_v1.1.csv
+## train_v1.4.csv
+1. lineID
+2. day
+3. pid
+4. adFlag                              
+5. availability
+6. competitorPrice                               
+7. click
+8. basket                                        
+9. order
+10. price                                        
+11. revenue
+12. date                                          
+13. weekday_number
+14. weekday_name                                  
+15. week
+16. monthHalf"                                     
+17. month
+18. holiday                                      
+19. weekend
+20. actionType                                   
+21. alreadyBoughtOnSameDay  **NOTE: Contains WRONG VALUES in this version!!!**
+22. quantity                                      
+23. diffPriceCompetitorPrice
+24. ratioDiffPriceCompetitorPriceToPrice          
+25. ratioDiffPriceCompetitorPriceToCompetitorPrice
+26. priceNorm                                     
+27. competitorPriceNorm
+28. factorizedRelationPriceCompetitorPrice        
+29. meanPricePerProduct
+30. productActionCounter                          
+31. productOrderCounter
+32. productOrderRatio   
+
+## train_v1.2.csv
 1. lineID
 2. day
 3. pid
