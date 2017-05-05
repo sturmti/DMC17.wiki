@@ -7,7 +7,8 @@ For every process in rapidminer, document the best result in the format below.
 - Start with the process # and name and the best RMSE Result and Accuracy.
 - Then answer the points 1) to 6) and 
 - add a conclusion. What needs to be further investigated? What can be excluded?? Anything of importance.
-- Classification Results (two-step approach): [Order Prediction Process](https://github.com/sturmti/DMC17/wiki/Order-Prediction-Processes).
+- Classification Results (two-step approach): [Order Prediction Processes](https://github.com/sturmti/DMC17/wiki/Order-Prediction-Processes).
+- Regression Results (two-step approach): [Regression Processes](https://github.com/sturmti/DMC17/wiki/Regression-Processes).
 
 | Category                          |                      |                                  |
 | ------------                      | -----------          | -------------                    |
