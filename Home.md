@@ -16,6 +16,7 @@ to analyze and prepare the data
 to analyze and compare different Mining techniques, combinations and ensembles and to validate, change or dismiss assumptions from the previous task.
 - [Processes - Results](https://github.com/sturmti/DMC17/wiki/Processes---Results)
 - [Order Prediction Processes](https://github.com/sturmti/DMC17/wiki/Order-Prediction-Processes)
+- [Regression Processes](https://github.com/sturmti/DMC17/wiki/Regression-Processes)
 - [Baseline](https://github.com/sturmti/DMC17/wiki/Baseline)
 
 ### And Interpretation
