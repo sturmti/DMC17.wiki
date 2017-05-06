@@ -236,12 +236,15 @@ Höchstwahrscheinlich handelt es sich um ein Flag, das angibt, ob das Produkt ei
 * Generika sind im Durchschnitt preiswerter als andere Produkte; wird also vermutlich ein relevanter Wert bei der Revenue-Prediction sein
 
 ## Sales Index
-* possible Values: 40 (~35%), 44 (~0,006%) , 52 (~4,5%), 53 (~60%)
-* 53: 60% - 38% of orders - seams to be without any restrictions (e.g. sanitary pads, tampons, bonbons, lancets, needles, ...)
-* 40: 35% of products - 57,4% of orders - seams to need prescription (e.g. infusion materials, injection materials, ...)
-* 52: 4,5% - 3,6% of orders - ? (13,8% tea and 11,8% filter bags)
-* 44: 0,006% - 1% of orders - ? (many tablets, ... - nothing suspicious)
-* dispensing regulation code - in which amounts can a product be sold  --> influence on quantity --> influence on revenue
+Dispensing Regulation Code --> in which amounts can a product be sold  --> influence on quantity --> influence on revenue
+Possible Values:
+
+|    | percentage of all products | percentage of all orders | meaning | pharmForm |
+| -- | -------  | -------- | ------- | ------ |
+| 53 |   60%  |   38%  |  without restrictions  | e.g. sanitary pads, tampons, bonbons, lancets, needles, ...  |
+| 40 |   35%   |   57,4%  |  prescription required  | e.g. infusion materials, injection materials, ...  |
+| 52 |   4,5%   |   3,6%  |  ?  | 13,8% tea and 11,8% filter bags  |
+| 44 |   0,006%   |   1%  |  ?  | many tablets, ... --> nothing suspicious  |
 
 Daily quantity average per salesIndex:
 <img src="https://github.com/sturmti/DMC17/blob/master/Pictures/average_Quantity_by_salesIndex.jpg" width="900">
