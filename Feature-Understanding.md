@@ -244,7 +244,7 @@ Possible Values:
 | 53 |   60%  |   38%  |  without restrictions  | e.g. sanitary pads, tampons, bonbons, lancets, needles, ...  |
 | 40 |   35%   |   57,4%  |  prescription required  | e.g. infusion materials, injection materials, ...  |
 | 52 |   4,5%   |   3,6%  |  ?  | 13,8% tea and 11,8% filter bags  |
-| 44 |   0,006%   |   1%  |  ?  | many tablets, ... --> nothing suspicious  |
+| 44 |   0,6%   |   1%  |  ?  | many tablets, ... --> nothing suspicious  |
 
 Daily quantity average per salesIndex:
 <img src="https://github.com/sturmti/DMC17/blob/master/Pictures/average_Quantity_by_salesIndex.jpg" width="900">
