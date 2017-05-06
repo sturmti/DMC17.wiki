@@ -237,6 +237,10 @@ Höchstwahrscheinlich handelt es sich um ein Flag, das angibt, ob das Produkt ei
 
 ## Sales Index
 * possible Values: 40 (~35%), 44 (~0,006%) , 52 (~4,5%), 53 (~60%)
+* 53: 60% - 38% of orders - seams to be without any restrictions (e.g. sanitary pads, tampons, bonbons, lancets, needles, ...)
+* 40: 35% of products - 57,4% of orders - seams to need prescription (e.g. infusion materials, injection materials, ...)
+* 52: 4,5% - 3,6% of orders - ? (13,8% tea and 11,8% filter bags)
+* 44: 0,006% - 1% of orders - ? (many tablets, ... - nothing suspicious)
 * dispensing regulation code - in which amounts can a product be sold  --> influence on quantity --> influence on revenue
 
 Daily quantity average per salesIndex:
