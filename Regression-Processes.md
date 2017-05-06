@@ -15,7 +15,7 @@ Conclusion: --
 
 ---------
 
-**RMSE 4.644**
+**RMSE 4.640**
 R1_03_Regression for R2_Avg Quantity
 
 | Category                          |                      |                                  |
@@ -31,7 +31,7 @@ Conclusion: Manually 'predicting' revenue for order = 0 and average quantity = 1
 
 Not applying the model for the products with a average quantity of 1 seems reasonable. However, it is interesting to notice that from day 23-63 there are 8,072 products with a avg. of 1 and in comparison from day 23-92 there are only 7,858 products. Thus, we mislabeled about 200 products. 
 
-**RMSE 4.824**
+**RMSE 4.818**
 R1_03_Regression for R2_Salesindex
 
 | Category                          |                      |                                  |
