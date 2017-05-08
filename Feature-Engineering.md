@@ -20,6 +20,11 @@
 * **competitorPriceNorm:** Normalized competitorPrice  
 (= competitorPrice/max(competitorPrice))
 * **factorizedRelationPriceCompetitorPrice:** Indicates the relation between price and competitor price (e.g. price < competitorPrice) with 3 corresponding ordered factors: "lower", "equal", "higher" (and NA if either price or competitor is NA)
+* **maxPrice:** max price per pid
+* **minPrice:** min price per pid
+* **maxMinPriceVariance:** maxPrice - minPrice (= absolute variance)
+* **maxMinPriceVarianceRatioToMaxPrice:** maxMinPriceVariance/maxPrice 
+(= relative maxMinPriceVariance ratio to maxPrice)
 
 ## Based on: price and pid
 * **meanPricePerProduct**: mean price for each product (= for each pid) over time
