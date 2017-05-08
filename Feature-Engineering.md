@@ -23,6 +23,10 @@
 
 ## Based on: price and pid
 * **meanPricePerProduct**: mean price for each product (= for each pid) over time
+* **highestPrice**: highest price overtime
+* **LowestPrice**: loweste price overtime
+* **variance(Price)**: price variane overtime
+* **has competitor**: Is a competitor price available?
 
 ## Based on: click, basket, order and pid
 * **productOrderCounter**: Number of order transactions with a certain product in train data
@@ -46,6 +50,9 @@
 ## Based on: unit
 * **unit_is_ST:** Bins the unit feature into 2 bins: 0 and 1 (with 1 indicating: unit == "ST")
 * **unit_ST_ML_OTHER:** Bins the unit feature into 3 bins: "ST", "ML" and "OTHER"
+* **SameProductAttributes:** All products with the same product attributes
+* **GroupSizeSameProductAttributes:** Counts how many products belong to such a group
+
 ## Based on: content
 * **numberOfPackages:** Represents the first number of the nominals -> number of packages of each product  
 *(NOTE: the 2 strange values "PAL" and "L 125" are handled as NAs  and values like "3X5X10" are interpreted as 15 (= 3*5)*
@@ -62,5 +69,6 @@
 * **diff_rrp_competitorPrice:** absolute difference between rrp and competitorPrice (= rrp - competitorPrice)
 * **ratio_diff_rrp_competitorPrice_to_rrp:** relative difference between rrp and competitorPrice (= (rrp - competitorPrice)/rrp)
 * **pricePerPiece:** price per piece (price / total number of pieces)
-* **competitorPricePerPiece:** competitorPrice per piece (competitorPrice / total number of pieces)
-* **rrpPerPiece:** rrp per piece (rrp / total number of pieces)
+* **DayTime:** When does a transaction take place during the day? 
+* **DayID:** Transaction Count per Day
+* **lineIDPerDay:** Total number of line IDs per day
