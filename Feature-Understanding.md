@@ -393,3 +393,21 @@ Fun Fact: We have one Product (PID 2655) which is clicked very ofen but is sold 
 In general wie should keep in mind that ~3.100 of our ~22.000 products are never sold. Thus, 14% of all products never give any revenue!
 
 If we filter this never-bought products out and afterwards compare the products that are relatively often bought with the ones who are relatively rare bought we can see that the rrp seams to have the most prominent influence on how often a product is ordered in relation to its click and basket lines --> There is a slight **negative correlation between the rrp and the ratio of how often a product is bought and how often not**. Besides that I did not find any other characteristics of our low revenue product.
+
+## Correlation Matrix - For order, flag and revenue
+In this section will given a overview about the correlation based on revenue, order and flag to our self created features.
+
+Dependencies between the features, which is relevant for order oder which features has impact on the revenue, couldnt be selected with the correlation matrix only.
+
+Generell features with correlation -- not evaluated:
+revenue -- click, order, actionType. hasRevenue
+order -- click, revenue, actionType, hasRevenue
+flag -- pid
+
+This features has a higher value than 0,100 in the correlation matrix.
+
+Otherwise, there are no potential correlation between revenue, flag and order to our self created features.
+A correlation has only relevance if the value are higher than 0,100.
+But if we look hat the given attributes from DMC17 there are some correlation for revenue and order. One of these correlations are the actionType.
+
+For more and better response it is usefull to create new features based on reveneu + feature , oder  features.
