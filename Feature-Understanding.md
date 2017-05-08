@@ -411,3 +411,9 @@ A correlation has only relevance if the value are higher than 0,100.
 But if we look hat the given attributes from DMC17 there are some correlation for revenue and order. One of these correlations are the actionType.
 
 For more and better response it is usefull to create new features based on reveneu + feature , oder  features.
+
+## Intra Day Feature
+
+It is possible to see a clear intra day trend for the different sales indices and the adflag.
+![Average Day](https://github.com/sturmti/DMC17/blob/master/Pictures/Average_Day_Order.png)
+![Day 65](https://github.com/sturmti/DMC17/blob/master/Pictures/Day_65_Order.png)
